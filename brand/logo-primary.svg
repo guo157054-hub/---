@@ -1,0 +1,25 @@
+<svg width="560" height="160" viewBox="0 0 560 160" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">学点儿主标志</title>
+  <desc id="desc">由打开的书页、向下扎根和向上生长的仙人掌嫩芽组成的学点儿品牌标志。</desc>
+  <rect width="560" height="160" rx="28" fill="#FFFFFF"/>
+  <rect x="16" y="16" width="528" height="128" rx="22" fill="#F9F6F0"/>
+  <g transform="translate(44 34)">
+    <path d="M46 71C34 61 21 57 8 59V18C23 16 37 20 46 30V71Z" fill="#F7EBCF" stroke="#2D6A4F" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M46 71C58 61 71 57 84 59V18C69 16 55 20 46 30V71Z" fill="#F7EBCF" stroke="#2D6A4F" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M46 71V18" stroke="#2D6A4F" stroke-width="5" stroke-linecap="round"/>
+    <path d="M46 35C46 21 55 12 68 12" stroke="#70A37F" stroke-width="8" stroke-linecap="round"/>
+    <path d="M68 12C68 24 63 31 54 35" stroke="#70A37F" stroke-width="8" stroke-linecap="round"/>
+    <path d="M46 72C40 83 35 91 27 98" stroke="#C17F59" stroke-width="5" stroke-linecap="round"/>
+    <path d="M46 72C51 84 58 92 68 99" stroke="#C17F59" stroke-width="5" stroke-linecap="round"/>
+    <path d="M46 72C46 85 46 94 46 105" stroke="#C17F59" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="28" cy="98" r="4.5" fill="#C17F59"/>
+    <circle cx="68" cy="99" r="4.5" fill="#C17F59"/>
+    <circle cx="46" cy="105" r="4.5" fill="#C17F59"/>
+  </g>
+  <g transform="translate(168 47)">
+    <text x="0" y="48" fill="#244D3E" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, system-ui, sans-serif" font-size="44" font-weight="750" letter-spacing="0">学点儿</text>
+    <text x="2" y="78" fill="#75665A" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, system-ui, sans-serif" font-size="17" font-weight="500" letter-spacing="0">把看过的内容，长成自己的知识</text>
+  </g>
+  <path d="M491 52C501 65 506 78 506 94" stroke="#527A95" stroke-width="5" stroke-linecap="round"/>
+  <path d="M491 52C481 65 476 78 476 94" stroke="#527A95" stroke-width="5" stroke-linecap="round"/>
+</svg>

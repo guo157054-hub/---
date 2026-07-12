@@ -1,0 +1,16 @@
+<svg width="420" height="96" viewBox="0 0 420 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">学点儿横版标志</title>
+  <desc id="desc">学点儿横版品牌标志，适合导航栏和页头使用。</desc>
+  <g transform="translate(6 10)">
+    <path d="M38 58C28 50 18 47 7 49V15C19 13 30 17 38 25V58Z" fill="#F7EBCF" stroke="#2D6A4F" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M38 58C48 50 58 47 69 49V15C57 13 46 17 38 25V58Z" fill="#F7EBCF" stroke="#2D6A4F" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M38 58V15" stroke="#2D6A4F" stroke-width="4" stroke-linecap="round"/>
+    <path d="M38 28C38 17 45 9 56 9" stroke="#70A37F" stroke-width="7" stroke-linecap="round"/>
+    <path d="M56 9C56 19 52 25 45 28" stroke="#70A37F" stroke-width="7" stroke-linecap="round"/>
+    <path d="M38 59C33 68 28 75 22 81" stroke="#C17F59" stroke-width="4" stroke-linecap="round"/>
+    <path d="M38 59C43 69 48 75 56 82" stroke="#C17F59" stroke-width="4" stroke-linecap="round"/>
+    <path d="M38 59V86" stroke="#C17F59" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="100" y="48" fill="#244D3E" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, system-ui, sans-serif" font-size="34" font-weight="750" letter-spacing="0">学点儿</text>
+  <text x="102" y="73" fill="#75665A" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, system-ui, sans-serif" font-size="14" font-weight="500" letter-spacing="0">收集、思考、看见成长</text>
+</svg>

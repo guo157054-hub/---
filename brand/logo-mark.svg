@@ -1,0 +1,17 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">学点儿图形标</title>
+  <desc id="desc">打开的书页托起仙人掌嫩芽，底部根系代表知识积累。</desc>
+  <circle cx="256" cy="256" r="228" fill="#F9F6F0"/>
+  <circle cx="256" cy="256" r="228" stroke="#D9C9A7" stroke-width="16"/>
+  <path d="M256 332C199 286 139 270 78 280V120C148 110 213 129 256 176V332Z" fill="#F7EBCF" stroke="#2D6A4F" stroke-width="22" stroke-linejoin="round"/>
+  <path d="M256 332C313 286 373 270 434 280V120C364 110 299 129 256 176V332Z" fill="#F7EBCF" stroke="#2D6A4F" stroke-width="22" stroke-linejoin="round"/>
+  <path d="M256 330V120" stroke="#2D6A4F" stroke-width="22" stroke-linecap="round"/>
+  <path d="M256 190C256 120 301 78 366 78" stroke="#70A37F" stroke-width="38" stroke-linecap="round"/>
+  <path d="M366 78C366 139 341 174 296 192" stroke="#70A37F" stroke-width="38" stroke-linecap="round"/>
+  <path d="M256 334C229 384 204 419 168 452" stroke="#C17F59" stroke-width="22" stroke-linecap="round"/>
+  <path d="M256 334C281 386 312 423 356 456" stroke="#C17F59" stroke-width="22" stroke-linecap="round"/>
+  <path d="M256 334V464" stroke="#C17F59" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="168" cy="452" r="17" fill="#C17F59"/>
+  <circle cx="356" cy="456" r="17" fill="#C17F59"/>
+  <circle cx="256" cy="464" r="17" fill="#C17F59"/>
+</svg>
